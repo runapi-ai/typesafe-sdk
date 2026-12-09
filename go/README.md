@@ -44,7 +44,7 @@ Use the public Go module with `github.com/runapi-ai/core-sdk/go` options when bu
 - Model page: https://runapi.ai/models/jev
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/typesafe/system-one
-- Pricing and rate limits: https://runapi.ai/models/jev/jev-latest
+- Pricing and rate limits: https://runapi.ai/models/jev
 - Provider comparison: https://runapi.ai/providers/typesafe
 - Full catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/typesafe-sdk

@@ -34,7 +34,7 @@ Use the BOM when multiple RunAPI Java modules are installed:
 
 ```kotlin
 dependencies {
-  implementation(platform("ai.runapi:runapi-bom:0.12.0"))
+  implementation(platform("ai.runapi:runapi-bom:0.12.2"))
   implementation("ai.runapi:runapi-typesafe")
 }
 ```
@@ -98,7 +98,7 @@ try {
 - Model page: https://runapi.ai/models/jev
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/typesafe/system-one
-- Pricing and rate limits: https://runapi.ai/models/jev/jev-latest
+- Pricing and rate limits: https://runapi.ai/models/jev
 - Provider comparison: https://runapi.ai/providers/typesafe
 - Full catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/typesafe-sdk

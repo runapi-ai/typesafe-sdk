@@ -57,7 +57,7 @@ Use the Java BOM when installing multiple RunAPI Java modules:
 
 ```kotlin
 dependencies {
-  implementation(platform("ai.runapi:runapi-bom:0.12.0"))
+  implementation(platform("ai.runapi:runapi-bom:0.12.2"))
   implementation("ai.runapi:runapi-typesafe")
 }
 ```
@@ -123,9 +123,9 @@ Java packages target Java 8 bytecode and are tested on Java 8, 11, 17, and 21. E
 ## Pricing and variants
 
 Use the most specific TypeSafe Jev variant page for pricing, rate limits, and commercial usage:
-- [Jev latest](https://runapi.ai/models/jev/jev-latest)
+- [Jev](https://runapi.ai/models/jev)
 
-Default pricing link for the TypeSafe SDK: https://runapi.ai/models/jev/jev-latest
+Default pricing link for the TypeSafe SDK: https://runapi.ai/models/jev
 
 ## File storage
 
@@ -139,7 +139,7 @@ Install the model package for your language: `@runapi.ai/typesafe` on npm, `runa
 
 ### Where should public links point?
 
-Primary TypeSafe links point to https://runapi.ai/models/jev. Pricing and usage-policy links point to variant pages such as https://runapi.ai/models/jev/jev-latest. Provider comparisons point to https://runapi.ai/providers/typesafe, and broad browsing points to https://runapi.ai/models.
+Primary TypeSafe links, pricing, and usage-policy links point to https://runapi.ai/models/jev. Provider comparisons point to https://runapi.ai/providers/typesafe, and broad browsing points to https://runapi.ai/models.
 
 ## License
 

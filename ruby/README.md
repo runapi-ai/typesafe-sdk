@@ -34,14 +34,14 @@ puts result.answers
 
 ## Language notes
 
-Use Ruby keyword arguments and the `RunApi::Typesafe` error classes when building classify, route, score, or branch jobs. `state` may be text or a structured object. `questions` is a map of named Choice, Score, or Noul questions.
+Use Ruby keyword arguments and the `RunApi::Core` error classes when building classify, route, score, or branch jobs. `state` may be text or a structured object. `questions` is a map of named Choice, Score, or Noul questions.
 
 ## Links
 
 - Model page: https://runapi.ai/models/jev
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/typesafe/system-one
-- Pricing and rate limits: https://runapi.ai/models/jev/jev-latest
+- Pricing and rate limits: https://runapi.ai/models/jev
 - Provider comparison: https://runapi.ai/providers/typesafe
 - Full catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/typesafe-sdk
